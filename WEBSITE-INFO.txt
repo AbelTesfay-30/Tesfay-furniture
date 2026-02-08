@@ -1,0 +1,80 @@
+========================================
+TESFAY FURNITURE WEBSITE - QUICK GUIDE
+========================================
+
+✅ COMPLETED UPDATES:
+
+1. ALL FILES MOVED TO ROOT FOLDER
+   - style.css (moved from css/)
+   - main.js (moved from js/)
+   - All HTML files already in root
+
+2. REAL-WORLD PROFESSIONAL IMAGES ADDED
+   All images are from Unsplash (free high-quality stock photos):
+   
+   HOME PAGE:
+   - Hero background: Modern living room
+   - Sofas category: Contemporary sofa
+   - Beds category: Luxury bedroom
+   - Dining Sets: Elegant dining room
+   - Office Furniture: Professional workspace
+   
+   ABOUT PAGE:
+   - Workshop image: Professional furniture crafting
+   
+   PRODUCTS PAGE (15 products with real images):
+   - Living Room: Sofas, coffee tables, TV units
+   - Bedroom: Beds, wardrobes, nightstands, dressing tables
+   - Office: Desks, chairs, bookshelves, conference tables
+   - Custom: Dining sets, kitchen cabinets, closets
+   
+   CONTACT PAGE:
+   - Map section: Professional showroom image
+
+3. ALL LINKS UPDATED
+   ✓ CSS: href="style.css" (was css/style.css)
+   ✓ JS: src="main.js" (was js/main.js)
+   ✓ All navigation links working
+   ✓ All internal page links functional
+
+4. FEATURES INCLUDED:
+   ✓ Responsive design (mobile, tablet, desktop)
+   ✓ Mobile hamburger menu
+   ✓ Smooth scroll animations
+   ✓ Product filtering system
+   ✓ Testimonial slider (auto-rotating)
+   ✓ Contact form with validation
+   ✓ Scroll-to-top button
+   ✓ Professional color scheme
+   ✓ Google Fonts integration
+
+========================================
+HOW TO USE THE WEBSITE:
+========================================
+
+1. Open index.html in any web browser
+2. Navigate through pages using the menu
+3. All features work without a server
+4. Images load from Unsplash CDN (requires internet)
+
+========================================
+CONTACT INFORMATION:
+========================================
+
+Phone: 0925063554
+Email: info@tesfayfurniture.com
+Location: Addis Ababa, Ethiopia
+
+========================================
+TECHNICAL DETAILS:
+========================================
+
+- Pure HTML5, CSS3, JavaScript (no frameworks)
+- No build process required
+- No dependencies to install
+- Works offline (except images)
+- Cross-browser compatible
+- SEO-friendly structure
+- Accessible design
+
+========================================
